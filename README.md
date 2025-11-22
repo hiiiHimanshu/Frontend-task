@@ -1,6 +1,9 @@
 # Scalable Web App (React + Express + Postgres)
 
 Modern full-stack starter with JWT authentication, profile management, and task CRUD. Frontend is a Vite + React + Tailwind dashboard; backend is Express with Postgres, bcrypt hashing, JWT cookies, and validation.
+<img width="3406" height="2022" alt="image" src="https://github.com/user-attachments/assets/bf4fb7ed-fdfe-447c-85c5-54fa7088a5e9" />
+<img width="3402" height="1888" alt="image" src="https://github.com/user-attachments/assets/107145dc-6607-4ef5-a9a8-480d5d664a2e" />
+
 
 ## Project Layout
 - `frontend/` – React app with protected routes, dashboard, filters, task CRUD, client-side validation.
