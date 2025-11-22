@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #0f172a;
+  background-color: #f8fafc;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, rgba(52, 211, 153, 0.08), transparent 30%),
+    radial-gradient(circle at 70% 10%, rgba(14, 165, 233, 0.08), transparent 25%),
+    #f8fafc;
+}
+
+.glass {
+  @apply rounded-2xl border border-white/60 bg-white/80 shadow-[0_16px_40px_rgba(15,23,42,0.08)] backdrop-blur;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-gradient-to-br from-sky-500 to-mint-500 px-4 py-2 text-sm font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-xl border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:-translate-y-0.5 hover:border-sky-300 hover:text-sky-700 focus:outline-none focus:ring-2 focus:ring-slate-200 focus:ring-offset-2;
+}
+
+.input {
+  @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm text-slate-800 shadow-inner shadow-slate-100 outline-none transition focus:border-sky-400 focus:ring-2 focus:ring-sky-100;
+}
